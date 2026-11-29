@@ -3,210 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NEXROA COIN (NXR) Official Website">
 <title>NEXROA COIN | NXR</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    background: #080808;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
-}
-
-header {
-    padding: 25px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid #302719;
-}
-
-.logo {
-    font-size: 28px;
-    font-weight: bold;
-    color: #d6ad55;
-    letter-spacing: 4px;
-}
-
-nav a {
-    color: #ddd;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #d6ad55;
-}
-
-.hero {
-    text-align: center;
-    padding: 130px 20px;
-    background: radial-gradient(ellipse, #30240e 0%, #080808 70%);
-}
-
-.hero h1 {
-    font-size: 75px;
-    color: #e2bd63;
-    letter-spacing: 10px;
-}
-
-.hero h2 {
-    font-size: 20px;
-    margin-top: 25px;
-    letter-spacing: 5px;
-}
-
-.hero p {
-    color: #aaa;
-    line-height: 1.8;
-    max-width: 650px;
-    margin: 25px auto;
-}
-
-.btn {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 15px 35px;
-    border: 1px solid #d6ad55;
-    color: #d6ad55;
-    text-decoration: none;
-    border-radius: 5px;
-}
-
-.btn:hover {
-    background: #d6ad55;
-    color: #080808;
-}
-
-section {
-    padding: 90px 10%;
-    text-align: center;
-}
-
-h3 {
-    font-size: 35px;
-    color: #d6ad55;
-    margin-bottom: 30px;
-}
-
-section p {
-    color: #bbb;
-    line-height: 2;
-    max-width: 750px;
-    margin: auto;
-}
-
-.card {
-    border: 1px solid #3a3018;
-    padding: 45px;
-    margin: 25px auto;
-    max-width: 650px;
-    background: #111;
-    border-radius: 8px;
-}
-
-.card h2 {
-    color: #e0b84f;
-    margin-bottom: 20px;
-}
-
-.token {
-    color: #d6ad55;
-    font-size: 25px;
-    margin-top: 20px;
-}
-
-footer {
-    border-top: 1px solid #302719;
-    text-align: center;
-    padding: 35px;
-    color: #888;
-    font-size: 13px;
-}
-
-@media(max-width:600px) {
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav a {
-        margin: 8px;
-    }
-
-    .hero h1 {
-        font-size: 45px;
-    }
-
-    .hero h2 {
-        font-size: 15px;
-    }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #403019}
+.logo{color:#dfb64e;font-size:27px;font-weight:bold;letter-spacing:4px}
+nav a{color:#ddd;text-decoration:none;margin-left:20px}
+nav a:hover{color:#dfb64e}
+.hero{text-align:center;padding:75px 20px 100px;background:radial-gradient(ellipse,#30230c,#080808 70%)}
+.coin{width:260px;height:260px;object-fit:contain;border-radius:50%;margin:0 auto 35px;filter:drop-shadow(0 0 25px #b58a32)}
+.hero h1{font-size:55px;letter-spacing:8px;color:#e1b84e}
+.hero h2{font-size:18px;letter-spacing:4px;margin:20px}
+.hero p{color:#aaa;line-height:1.8;max-width:650px;margin:20px auto}
+.btn{display:inline-block;margin-top:25px;padding:14px 32px;border:1px solid #d6ad55;color:#d6ad55;text-decoration:none}
+section{text-align:center;padding:80px 10%}
+h3{font-size:32px;color:#d6ad55;margin-bottom:25px}
+section p{color:#bbb;line-height:2;max-width:750px;margin:auto}
+.card{border:1px solid #44351a;background:#111;padding:40px;margin:20px auto;max-width:650px}
+.card h2{color:#e1b84e;margin-bottom:15px}
+footer{text-align:center;padding:30px;border-top:1px solid #403019;color:#888}
+@media(max-width:600px){header{flex-direction:column;gap:20px}.hero h1{font-size:38px}nav a{margin:8px}}
 </style>
 </head>
 <body>
 <header>
-    <div class="logo">NEXROA</div>
+<div class="logo">NEXROA</div>
+<nav>
+<a href="#about">About</a>
+<a href="#vision">Vision</a>
+<a href="#founder">Founder</a>
+</nav>
 </header>
 <div class="hero">
+<img class="coin" src="nexroa-coin.png" alt="NEXROA COIN">
 <h1>NEXROA</h1>
-
 <h2>THE FUTURE OF DIGITAL ASSETS</h2>
-
-<p>
-    Introducing NEXROA COIN (NXR),
-    a cryptocurrency project with a vision
-    for innovation and the digital economy.
-</p>
-
+<p>Introducing NEXROA COIN (NXR), a cryptocurrency project with a vision for innovation and the digital economy.</p>
 <a href="#about" class="btn">EXPLORE NEXROA</a>
 </div>
 <section id="about">
-<h3>About NEXROA</h3>
-
-<p>
-    NEXROA COIN (NXR) is a cryptocurrency project
-    focused on exploring blockchain technology
-    and developing a digital ecosystem.
-</p>
+<h3>ABOUT NEXROA</h3>
+<p>NEXROA COIN (NXR) is a cryptocurrency project focused on exploring blockchain technology and developing a digital ecosystem.</p>
 </section>
 <section id="vision">
-<h3>Our Vision</h3>
-
-<p>
-    Our vision is to build an innovative digital
-    ecosystem and explore new opportunities
-    in blockchain technology.
-</p>
+<h3>OUR VISION</h3>
+<p>Our vision is to build an innovative digital ecosystem and explore new opportunities in blockchain technology.</p>
 </section>
 <section id="founder">
 <h3>PROJECT FOUNDER</h3>
-
 <div class="card">
-
-    <h2>Yousif Sardar Yousif</h2>
-
-    <p>Founder of NEXROA COIN (NXR)</p>
-
+<h2>Yousif Sardar Yousif</h2>
+<p>Founder of NEXROA COIN (NXR)</p>
 </div>
 </section>
 <footer>
-<p>© 2026 NEXROA COIN. All Rights Reserved.</p>
-
-<p style="margin-top:12px">
-    Official Project Website
-</p>
+© 2026 NEXROA COIN. All Rights Reserved.
 </footer>
 </body>
 </html>
 :::
+
