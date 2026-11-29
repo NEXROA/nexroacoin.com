@@ -3,65 +3,315 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="NEXROA COIN (NXR) - Official project website.">
 <title>NEXROA COIN | NXR</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#080808;color:white;font-family:Arial,sans-serif}
-header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #403019}
-.logo{color:#dfb64e;font-size:27px;font-weight:bold;letter-spacing:4px}
-nav a{color:#ddd;text-decoration:none;margin-left:20px}
-nav a:hover{color:#dfb64e}
-.hero{text-align:center;padding:75px 20px 100px;background:radial-gradient(ellipse,#30230c,#080808 70%)}
-.coin{width:260px;height:260px;object-fit:contain;border-radius:50%;margin:0 auto 35px;filter:drop-shadow(0 0 25px #b58a32)}
-.hero h1{font-size:55px;letter-spacing:8px;color:#e1b84e}
-.hero h2{font-size:18px;letter-spacing:4px;margin:20px}
-.hero p{color:#aaa;line-height:1.8;max-width:650px;margin:20px auto}
-.btn{display:inline-block;margin-top:25px;padding:14px 32px;border:1px solid #d6ad55;color:#d6ad55;text-decoration:none}
-section{text-align:center;padding:80px 10%}
-h3{font-size:32px;color:#d6ad55;margin-bottom:25px}
-section p{color:#bbb;line-height:2;max-width:750px;margin:auto}
-.card{border:1px solid #44351a;background:#111;padding:40px;margin:20px auto;max-width:650px}
-.card h2{color:#e1b84e;margin-bottom:15px}
-footer{text-align:center;padding:30px;border-top:1px solid #403019;color:#888}
-@media(max-width:600px){header{flex-direction:column;gap:20px}.hero h1{font-size:38px}nav a{margin:8px}}
+:root {
+  --gold: #d6ad55;
+  --light: #f4d98b;
+  --black: #080808;
+  --panel: #121212;
+  --muted: #aaa;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(8,8,8,.96);
+  border-bottom: 1px solid #3a2d16;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo {
+  color: var(--gold);
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+nav a { font-size: 13px; color: #ddd; }
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 650px;
+  padding: 90px 20px;
+  text-align: center;
+  background: radial-gradient(ellipse, #30230c, #080808 70%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.coin {
+  width: 190px;
+  height: 190px;
+  border: 5px solid var(--gold);
+  border-radius: 50%;
+  background: radial-gradient(circle, #35260e, #080808);
+  box-shadow: 0 0 35px #9b762e;
+  display: grid;
+  place-items: center;
+  margin-bottom: 35px;
+}
+.coin span {
+  font-size: 55px;
+  color: var(--light);
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px #d6ad55;
+}
+.hero h1 {
+  font-size: clamp(40px, 8vw, 75px);
+  letter-spacing: 8px;
+  color: var(--light);
+}
+.hero h2 {
+  color: var(--gold);
+  font-size: 16px;
+  letter-spacing: 5px;
+  margin-top: 15px;
+}
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 25px auto;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 30px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  color: var(--gold);
+  margin: 8px;
+}
+.btn:hover {
+  background: var(--gold);
+  color: #080808;
+}
+section {
+  padding: 85px 9%;
+  text-align: center;
+  scroll-margin-top: 85px;
+}
+section h2 {
+  font-size: 32px;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+section p {
+  max-width: 800px;
+  margin: auto;
+  color: #bbb;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid #45351b;
+  border-radius: 9px;
+  padding: 30px 20px;
+}
+.card h3 { color: var(--light); margin-bottom: 12px; }
+.card p { font-size: 14px; }
+.highlight { color: var(--gold); }
+.founder {
+  max-width: 600px;
+  margin: auto;
+  border: 1px solid var(--gold);
+  padding: 40px;
+  border-radius: 10px;
+  background: #111;
+}
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+.socials a {
+  border: 1px solid #6b5228;
+  color: var(--gold);
+  padding: 12px 18px;
+  border-radius: 5px;
+}
+.socials a:hover { background: var(--gold); color: #080808; }
+footer {
+  border-top: 1px solid #3a2d16;
+  padding: 35px 15px;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { min-height: 550px; }
+  section { padding: 65px 7%; }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">NEXROA</div>
-<nav>
-<a href="#about">About</a>
-<a href="#vision">Vision</a>
-<a href="#founder">Founder</a>
-</nav>
+  <div class="logo">NEXROA</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#vision">Vision</a>
+    <a href="#ecosystem">Ecosystem</a>
+    <a href="#tokenomics">Tokenomics</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#founder">Founder</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
+
+<main>
+
 <div class="hero">
-<img class="coin" src="nexroa-coin.png" alt="NEXROA COIN">
-<h1>NEXROA</h1>
-<h2>THE FUTURE OF DIGITAL ASSETS</h2>
-<p>Introducing NEXROA COIN (NXR), a cryptocurrency project with a vision for innovation and the digital economy.</p>
-<a href="#about" class="btn">EXPLORE NEXROA</a>
+  <div class="coin"><span>NXR</span></div>
+  <h1>NEXROA COIN</h1>
+  <h2>THE FUTURE OF DIGITAL ASSETS</h2>
+  <p>
+    Welcome to NEXROA COIN (NXR).
+    Discover our vision for innovation,
+    blockchain technology and the digital economy.
+  </p>
+  <a class="btn" href="#about">EXPLORE NEXROA</a>
 </div>
+
 <section id="about">
-<h3>ABOUT NEXROA</h3>
-<p>NEXROA COIN (NXR) is a cryptocurrency project focused on exploring blockchain technology and developing a digital ecosystem.</p>
+  <h2>ABOUT NEXROA</h2>
+  <p>
+    NEXROA COIN (NXR) is a cryptocurrency project
+    focused on exploring blockchain technology
+    and developing a digital ecosystem.
+    Our goal is to establish a clear foundation
+    for future development and innovation.
+  </p>
 </section>
+
 <section id="vision">
-<h3>OUR VISION</h3>
-<p>Our vision is to build an innovative digital ecosystem and explore new opportunities in blockchain technology.</p>
+  <h2>OUR VISION</h2>
+  <p>
+    We envision a connected digital future
+    where blockchain technology can create
+    new opportunities, accessibility and innovation.
+  </p>
 </section>
+
+<section id="ecosystem">
+  <h2>NEXROA ECOSYSTEM</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Blockchain</h3>
+      <p>Exploring blockchain technology and its possibilities.</p>
+    </div>
+    <div class="card">
+      <h3>Digital Assets</h3>
+      <p>Building a foundation for a digital asset ecosystem.</p>
+    </div>
+    <div class="card">
+      <h3>Community</h3>
+      <p>Connecting people interested in digital innovation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tokenomics">
+  <h2>TOKENOMICS</h2>
+  <p>
+    Official token supply, distribution, blockchain network
+    and contract details will be published after verification.
+  </p>
+  <div class="card" style="max-width:500px;margin:30px auto">
+    <h3>NEXROA COIN</h3>
+    <p class="highlight">Ticker: NXR</p>
+    <p>Network: To be announced</p>
+    <p>Contract: To be announced</p>
+  </div>
+</section>
+
+<section id="roadmap">
+  <h2>PROJECT ROADMAP</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Phase 1</h3>
+      <p>Project identity and official website.</p>
+    </div>
+    <div class="card">
+      <h3>Phase 2</h3>
+      <p>Whitepaper and technical planning.</p>
+    </div>
+    <div class="card">
+      <h3>Phase 3</h3>
+      <p>Blockchain development and testing, subject to project decisions.</p>
+    </div>
+    <div class="card">
+      <h3>Phase 4</h3>
+      <p>Community development and future ecosystem expansion.</p>
+    </div>
+  </div>
+</section>
+
+<section id="whitepaper">
+  <h2>WHITEPAPER</h2>
+  <p>
+    The official NEXROA COIN whitepaper is currently
+    being prepared. Technical specifications and
+    project details will be published here.
+  </p>
+</section>
+
 <section id="founder">
-<h3>PROJECT FOUNDER</h3>
-<div class="card">
-<h2>Yousif Sardar Yousif</h2>
-<p>Founder of NEXROA COIN (NXR)</p>
-</div>
+  <h2>PROJECT FOUNDER</h2>
+  <div class="founder">
+    <h3 class="highlight">Yousif Sardar Yousif</h3>
+    <p>Founder of NEXROA COIN (NXR)</p>
+  </div>
 </section>
+
+<section id="contact">
+  <h2>CONNECT WITH NEXROA</h2>
+  <p>
+    Official community and social media links
+    will be published here when accounts are created.
+  </p>
+  <div class="socials">
+    <a href="https://t.me/NEXROACOIN">Telegram</a>
+    <a href="https://x.com/NEXROACOIN">X / Twitter</a>
+    <a href="https://instagram.com/nexroacoin">Instagram</a>
+    <a href="https://facebook.com/NEXROACOIN">Facebook</a>
+    <a href="https://youtube.com/@NEXROACOIN">YouTube</a>
+    <a href="mailto:contact@nexroacoin.com">Email</a>
+  </div>
+</section>
+
+</main>
+
 <footer>
-© 2026 NEXROA COIN. All Rights Reserved.
+  <p>© 2026 NEXROA COIN. All Rights Reserved.</p>
+  <p>Official Project Website</p>
 </footer>
+
 </body>
 </html>
-:::
-
