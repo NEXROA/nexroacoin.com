@@ -1,467 +1,599 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>YBADI COIN | The Next Digital Era</title>
+<title>YBADI COIN | Official Website</title>
+<meta name="description" content="YBADI COIN - A digital asset project designed for the BNB Smart Chain ecosystem.">
 
-  <meta name="description" content="YBADI COIN is a digital token project designed for the BNB Smart Chain ecosystem. Discover the project, token details and roadmap.">
-  <meta name="theme-color" content="#080808">
+<style>
+:root {
+  --gold: #d6ad55;
+  --gold-light: #f5dc9a;
+  --black: #080808;
+  --card: #121212;
+  --white: #ffffff;
+  --gray: #aaa;
+}
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    body {
-      background: #080808;
-      color: #ffffff;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-    }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, Tahoma, sans-serif;
+  line-height: 1.7;
+}
 
-    :root {
-      --gold: #d6ad55;
-      --light-gold: #f4d98c;
-      --black: #080808;
-      --card: #111111;
-      --muted: #a5a5a5;
-    }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: rgba(8,8,8,.96);
+  border-bottom: 1px solid #55421f;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
 
-    header {
-      width: 100%;
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid rgba(214,173,85,0.2);
-      position: sticky;
-      top: 0;
-      background: rgba(8,8,8,0.95);
-      backdrop-filter: blur(12px);
-      z-index: 100;
-    }
+.brand svg {
+  width: 43px;
+  height: 43px;
+}
 
-    .logo {
-      color: var(--gold);
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 3px;
-    }
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
 
-    nav {
-      display: flex;
-      gap: 28px;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  transition: .3s;
+}
 
-    nav a {
-      color: #ddd;
-      font-size: 14px;
-      transition: 0.3s;
-    }
+nav a:hover {
+  color: var(--gold);
+}
 
-    nav a:hover {
-      color: var(--gold);
-    }
+.hero {
+  min-height: 690px;
+  padding: 90px 7%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(circle, rgba(214,173,85,.16), transparent 55%),
+    #080808;
+}
 
-    .hero {
-      min-height: 650px;
-      padding: 100px 8%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at center, rgba(214,173,85,0.13), transparent 60%),
-        #080808;
-    }
+.globe-logo {
+  width: 175px;
+  height: 175px;
+  margin-bottom: 25px;
+  filter: drop-shadow(0 0 20px rgba(214,173,85,.3));
+}
 
-    .coin {
-      width: 155px;
-      height: 155px;
-      border: 4px solid var(--gold);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--gold);
-      font-size: 54px;
-      font-weight: 900;
-      box-shadow: 0 0 45px rgba(214,173,85,0.22);
-      margin-bottom: 35px;
-      background: linear-gradient(145deg, #1d1a12, #080808);
-    }
+.hero h1 {
+  color: var(--gold);
+  font-size: clamp(48px, 9vw, 88px);
+  letter-spacing: 10px;
+  font-weight: 900;
+}
 
-    .hero h1 {
-      font-size: clamp(42px, 8vw, 78px);
-      letter-spacing: 8px;
-      color: var(--gold);
-      font-weight: 900;
-    }
+.hero h2 {
+  font-size: 21px;
+  letter-spacing: 4px;
+  margin-top: 5px;
+}
 
-    .hero h2 {
-      font-size: 22px;
-      font-weight: 400;
-      margin: 15px 0;
-      color: #eeeeee;
-      letter-spacing: 3px;
-    }
+.arabic {
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  color: var(--gold-light);
+  font-size: 17px;
+  margin-top: 5px;
+}
 
-    .hero p {
-      color: var(--muted);
-      max-width: 650px;
-      margin: 15px auto 30px;
-      font-size: 16px;
-    }
+.hero p {
+  max-width: 680px;
+  color: var(--gray);
+  margin: 22px auto;
+}
 
-    .button {
-      display: inline-block;
-      padding: 13px 30px;
-      background: var(--gold);
-      color: #080808;
-      border-radius: 4px;
-      font-weight: bold;
-      transition: 0.3s;
-    }
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: #080808;
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: .3s;
+}
 
-    .button:hover {
-      background: var(--light-gold);
-      transform: translateY(-3px);
-    }
+.button:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
 
-    section {
-      padding: 85px 8%;
-    }
+section {
+  padding: 85px 8%;
+}
 
-    .section-title {
-      text-align: center;
-      color: var(--gold);
-      font-size: 34px;
-      margin-bottom: 18px;
-    }
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
 
-    .section-description {
-      color: var(--muted);
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 45px;
-    }
+.section-heading h2 {
+  color: var(--gold);
+  font-size: 32px;
+  letter-spacing: 2px;
+}
 
-    .about {
-      background: #0d0d0d;
-      text-align: center;
-    }
+.section-heading .arabic {
+  display: block;
+}
 
-    .about-content {
-      max-width: 850px;
-      margin: auto;
-      color: #c4c4c4;
-      font-size: 17px;
-    }
+.description {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  color: #ccc;
+  font-size: 16px;
+}
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-      max-width: 1100px;
-      margin: auto;
-    }
+.about {
+  background: #101010;
+}
 
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(214,173,85,0.22);
-      padding: 30px 20px;
-      border-radius: 9px;
-      text-align: center;
-      transition: 0.3s;
-    }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
 
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: var(--gold);
-    }
+.card {
+  background: var(--card);
+  border: 1px solid rgba(214,173,85,.3);
+  border-radius: 9px;
+  padding: 28px 20px;
+  text-align: center;
+  transition: .3s;
+}
 
-    .card h3 {
-      color: var(--gold);
-      font-size: 17px;
-      margin-bottom: 12px;
-    }
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
 
-    .card p {
-      color: #ccc;
-      font-size: 16px;
-    }
+.card h3 {
+  color: var(--gold);
+  font-size: 18px;
+}
 
-    .roadmap {
-      background: #0d0d0d;
-    }
+.card p {
+  color: #ddd;
+  margin-top: 8px;
+}
 
-    .roadmap-item {
-      max-width: 750px;
-      margin: 18px auto;
-      padding: 22px;
-      background: #151515;
-      border-left: 3px solid var(--gold);
-      border-radius: 5px;
-    }
+.card .arabic {
+  font-size: 15px;
+}
 
-    .roadmap-item h3 {
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
+.roadmap {
+  background: #101010;
+}
 
-    .roadmap-item p {
-      color: #bbb;
-    }
+.roadmap-item {
+  max-width: 780px;
+  margin: 18px auto;
+  padding: 22px;
+  background: #171717;
+  border-left: 3px solid var(--gold);
+  border-radius: 5px;
+}
 
-    .notice {
-      max-width: 850px;
-      margin: auto;
-      padding: 25px;
-      border: 1px solid rgba(214,173,85,0.3);
-      background: #111;
-      border-radius: 8px;
-      text-align: center;
-      color: #ccc;
-    }
+.roadmap-item h3 {
+  color: var(--gold);
+}
 
-    .notice strong {
-      color: var(--gold);
-    }
+.roadmap-item p {
+  color: #ccc;
+  margin-top: 8px;
+}
 
-    footer {
-      padding: 35px 8%;
-      text-align: center;
-      background: #050505;
-      border-top: 1px solid rgba(214,173,85,0.2);
-    }
+.founder {
+  text-align: center;
+}
 
-    footer .footer-logo {
-      color: var(--gold);
-      font-size: 25px;
-      font-weight: 900;
-      letter-spacing: 4px;
-      margin-bottom: 10px;
-    }
+.founder-box {
+  max-width: 550px;
+  margin: auto;
+  padding: 35px;
+  background: linear-gradient(145deg,#171717,#0b0b0b);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+}
 
-    footer p {
-      color: #888;
-      font-size: 13px;
-      margin-top: 8px;
-    }
+.founder-box h3 {
+  color: var(--gold);
+  font-size: 25px;
+}
 
-    @media (max-width: 700px) {
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
+.status {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid rgba(214,173,85,.4);
+  background: #111;
+  border-radius: 8px;
+}
 
-      nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
+.status h3 {
+  color: var(--gold);
+}
 
-      nav a {
-        font-size: 12px;
-      }
+footer {
+  padding: 40px 7%;
+  text-align: center;
+  background: #050505;
+  border-top: 1px solid #55421f;
+}
 
-      .hero {
-        min-height: 570px;
-        padding: 70px 6%;
-      }
+footer .brand {
+  justify-content: center;
+  margin-bottom: 15px;
+}
 
-      .hero h1 {
-        letter-spacing: 4px;
-      }
+footer p {
+  color: #888;
+  font-size: 13px;
+  margin-top: 7px;
+}
 
-      section {
-        padding: 65px 6%;
-      }
-    }
-  </style>
+@media(max-width:750px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    min-height: 570px;
+  }
+
+  .hero h1 {
+    letter-spacing: 5px;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo">YBADI</div>
+
+  <div class="brand">
+
+    <svg viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="44" stroke="#d6ad55" stroke-width="3"/>
+      <ellipse cx="50" cy="50" rx="20" ry="44" stroke="#d6ad55" stroke-width="2"/>
+      <ellipse cx="50" cy="50" rx="44" ry="18" stroke="#d6ad55" stroke-width="2"/>
+      <path d="M8 50H92M50 6V94" stroke="#d6ad55" stroke-width="1.5"/>
+      <circle cx="25" cy="30" r="4" fill="#f5dc9a"/>
+      <circle cx="73" cy="28" r="4" fill="#f5dc9a"/>
+      <circle cx="70" cy="72" r="4" fill="#f5dc9a"/>
+      <circle cx="30" cy="70" r="4" fill="#f5dc9a"/>
+    </svg>
+
+    YBADI
+
+  </div>
 
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#token">Token</a>
+    <a href="#ecosystem">Ecosystem</a>
     <a href="#roadmap">Roadmap</a>
+    <a href="#founder">Founder</a>
   </nav>
+
 </header>
 
 <main>
 
-  <section class="hero" id="home">
-    <div class="coin">Y</div>
+<section class="hero" id="home">
 
-    <h1>YBADI</h1>
+  <svg class="globe-logo" viewBox="0 0 100 100" fill="none">
+    <circle cx="50" cy="50" r="44" stroke="#d6ad55" stroke-width="2.5"/>
+    <ellipse cx="50" cy="50" rx="20" ry="44" stroke="#d6ad55" stroke-width="1.8"/>
+    <ellipse cx="50" cy="50" rx="44" ry="18" stroke="#d6ad55" stroke-width="1.8"/>
+    <path d="M8 50H92M50 6V94" stroke="#d6ad55" stroke-width="1.5"/>
+    <path d="M25 30L50 50L73 28M30 70L50 50L70 72" stroke="#f5dc9a" stroke-width="1.5"/>
+    <circle cx="25" cy="30" r="4" fill="#f5dc9a"/>
+    <circle cx="73" cy="28" r="4" fill="#f5dc9a"/>
+    <circle cx="70" cy="72" r="4" fill="#f5dc9a"/>
+    <circle cx="30" cy="70" r="4" fill="#f5dc9a"/>
+    <circle cx="50" cy="50" r="5" fill="#d6ad55"/>
+  </svg>
 
-    <h2>THE NEXT DIGITAL ERA</h2>
+  <h1>YBADI</h1>
+
+  <h2>GLOBAL DIGITAL NETWORK</h2>
+  <div class="arabic">الشبكة الرقمية العالمية</div>
+
+  <p>
+    A new vision for digital assets, blockchain technology
+    and a connected global ecosystem.
+  </p>
+
+  <div class="arabic">
+    رؤية جديدة للأصول الرقمية وتقنية البلوكشين
+    ومنظومة عالمية مترابطة.
+  </div>
+
+  <br>
+
+  <a href="#about" class="button">EXPLORE YBADI</a>
+
+</section>
+
+<section class="about" id="about">
+
+  <div class="section-heading">
+    <h2>ABOUT YBADI</h2>
+    <span class="arabic">من نحن</span>
+  </div>
+
+  <p class="description">
+    YBADI is a digital asset project planned for the
+    BNB Smart Chain ecosystem. Our vision is to develop
+    a transparent and accessible blockchain ecosystem.
+  </p>
+
+  <p class="arabic description">
+    يبادي مشروع أصول رقمية يستهدف العمل ضمن منظومة
+    شبكة BNB الذكية، وتتمثل رؤيتنا في تطوير منظومة
+    بلوكشين شفافة ومتاحة للجميع.
+  </p>
+
+</section>
+
+<section id="token">
+
+  <div class="section-heading">
+    <h2>TOKEN INFORMATION</h2>
+    <span class="arabic">معلومات العملة</span>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Token Name</h3>
+      <p>YBADI COIN</p>
+      <div class="arabic">اسم العملة</div>
+    </div>
+
+    <div class="card">
+      <h3>Token Symbol</h3>
+      <p>YBADI</p>
+      <div class="arabic">رمز العملة المقترح</div>
+    </div>
+
+    <div class="card">
+      <h3>Blockchain</h3>
+      <p>BNB Smart Chain</p>
+      <div class="arabic">شبكة البلوكشين</div>
+    </div>
+
+    <div class="card">
+      <h3>Total Supply</h3>
+      <p>500,000,000</p>
+      <div class="arabic">إجمالي المعروض المستهدف</div>
+    </div>
+
+    <div class="card">
+      <h3>Token Standard</h3>
+      <p>BEP-20</p>
+      <div class="arabic">معيار العملة</div>
+    </div>
+
+    <div class="card">
+      <h3>Transaction Fees</h3>
+      <p>Planned: 0%</p>
+      <div class="arabic">الرسوم المستهدفة: صفر بالمئة</div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="about">
+
+  <div class="section-heading">
+    <h2>TOKENOMICS</h2>
+    <span class="arabic">اقتصاديات العملة</span>
+  </div>
+
+  <p class="description">
+    The proposed total supply of YBADI COIN is
+    500 million tokens. The final allocation plan
+    will be published in the official documentation.
+  </p>
+
+  <p class="arabic description">
+    إجمالي المعروض المقترح من عملة يبادي هو
+    500 مليون توكن. سيتم نشر خطة التوزيع النهائية
+    ضمن الوثائق الرسمية للمشروع.
+  </p>
+
+</section>
+
+<section id="ecosystem">
+
+  <div class="section-heading">
+    <h2>YBADI ECOSYSTEM</h2>
+    <span class="arabic">منظومة يبادي</span>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Digital Payments</h3>
+      <p>Future payment solutions.</p>
+      <div class="arabic">حلول الدفع الرقمية المستقبلية</div>
+    </div>
+
+    <div class="card">
+      <h3>Global Network</h3>
+      <p>A connected digital community.</p>
+      <div class="arabic">مجتمع رقمي مترابط عالمياً</div>
+    </div>
+
+    <div class="card">
+      <h3>Blockchain Services</h3>
+      <p>Future blockchain-based services.</p>
+      <div class="arabic">خدمات مستقبلية قائمة على البلوكشين</div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="roadmap" id="roadmap">
+
+  <div class="section-heading">
+    <h2>ROADMAP</h2>
+    <span class="arabic">خارطة الطريق</span>
+  </div>
+
+  <div class="roadmap-item">
+    <h3>PHASE 01 — FOUNDATION</h3>
+    <div class="arabic">المرحلة الأولى — التأسيس</div>
+    <p>Brand identity, website and project documentation.</p>
+    <div class="arabic">الهوية الرسمية والموقع الإلكتروني ووثائق المشروع.</div>
+  </div>
+
+  <div class="roadmap-item">
+    <h3>PHASE 02 — DEVELOPMENT</h3>
+    <div class="arabic">المرحلة الثانية — التطوير</div>
+    <p>Smart contract development and testing.</p>
+    <div class="arabic">تطوير العقد الذكي واختباره ومراجعته أمنياً.</div>
+  </div>
+
+  <div class="roadmap-item">
+    <h3>PHASE 03 — LAUNCH</h3>
+    <div class="arabic">المرحلة الثالثة — الإطلاق</div>
+    <p>Token deployment and liquidity preparation.</p>
+    <div class="arabic">نشر العملة وتجهيز السيولة.</div>
+  </div>
+
+  <div class="roadmap-item">
+    <h3>PHASE 04 — EXPANSION</h3>
+    <div class="arabic">المرحلة الرابعة — التوسع</div>
+    <p>Community growth and ecosystem development.</p>
+    <div class="arabic">توسيع المجتمع وتطوير المنظومة.</div>
+  </div>
+
+</section>
+
+<section class="founder" id="founder">
+
+  <div class="section-heading">
+    <h2>FOUNDER</h2>
+    <span class="arabic">المؤسس</span>
+  </div>
+
+  <div class="founder-box">
+    <h3>YOUSIF SARDAR YOUSIF</h3>
+    <div class="arabic">يوسف سردار يوسف</div>
+    <p>Founder of YBADI COIN</p>
+    <div class="arabic">مؤسس مشروع يبادي كوين</div>
+  </div>
+
+</section>
+
+<section>
+
+  <div class="section-heading">
+    <h2>PROJECT STATUS</h2>
+    <span class="arabic">حالة المشروع</span>
+  </div>
+
+  <div class="status">
+    <h3>UNDER DEVELOPMENT</h3>
+    <div class="arabic">المشروع قيد التطوير</div>
 
     <p>
-      A new vision for digital assets.
-      Built with ambition, transparency and a long-term vision
-      for the blockchain ecosystem.
+      The smart contract has not yet been deployed.
+      Official contract details will be published
+      after deployment and verification.
     </p>
 
-    <a href="#about" class="button">EXPLORE YBADI</a>
-  </section>
-
-  <section class="about" id="about">
-    <h2 class="section-title">ABOUT YBADI</h2>
-
-    <p class="section-description">
-      Discover the vision behind YBADI COIN.
+    <p class="arabic">
+      لم يتم نشر العقد الذكي حتى الآن.
+      سيتم الإعلان عن تفاصيل العقد الرسمية
+      بعد النشر والتحقق منه.
     </p>
+  </div>
 
-    <div class="about-content">
-      <p>
-        YBADI COIN is a digital token project planned for
-        the BNB Smart Chain ecosystem.
-        Our vision is to build a recognizable digital asset
-        supported by transparency, a clear roadmap and
-        a growing blockchain community.
-      </p>
-    </div>
-  </section>
-
-  <section id="token">
-    <h2 class="section-title">TOKEN INFORMATION</h2>
-
-    <p class="section-description">
-      The proposed token specifications.
-    </p>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>Token Name</h3>
-        <p>YBADI COIN</p>
-      </div>
-
-      <div class="card">
-        <h3>Token Symbol</h3>
-        <p>YBADI</p>
-      </div>
-
-      <div class="card">
-        <h3>Blockchain</h3>
-        <p>BNB Smart Chain</p>
-      </div>
-
-      <div class="card">
-        <h3>Total Supply</h3>
-        <p>500,000,000</p>
-      </div>
-
-      <div class="card">
-        <h3>Token Standard</h3>
-        <p>BEP-20</p>
-      </div>
-
-      <div class="card">
-        <h3>Transaction Fees</h3>
-        <p>Planned: 0%</p>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="roadmap" id="roadmap">
-    <h2 class="section-title">ROADMAP</h2>
-
-    <p class="section-description">
-      Our proposed development journey.
-    </p>
-
-    <div class="roadmap-item">
-      <h3>PHASE 01 — FOUNDATION</h3>
-      <p>
-        Brand identity, official website,
-        project documentation and community preparation.
-      </p>
-    </div>
-
-    <div class="roadmap-item">
-      <h3>PHASE 02 — DEVELOPMENT</h3>
-      <p>
-        Smart contract development,
-        testing and security review.
-      </p>
-    </div>
-
-    <div class="roadmap-item">
-      <h3>PHASE 03 — LAUNCH</h3>
-      <p>
-        Token deployment, blockchain verification
-        and liquidity preparation.
-      </p>
-    </div>
-
-    <div class="roadmap-item">
-      <h3>PHASE 04 — ECOSYSTEM</h3>
-      <p>
-        Community expansion, partnerships
-        and ecosystem development.
-      </p>
-    </div>
-  </section>
-
-  <section>
-    <h2 class="section-title">OFFICIAL PROJECT STATUS</h2>
-
-    <div class="notice">
-      <strong>Development Stage</strong>
-      <p>
-        YBADI COIN is currently in development.
-        The smart contract has not yet been deployed.
-        Contract address and official trading links
-        will be published after launch.
-      </p>
-    </div>
-  </section>
+</section>
 
 </main>
-<section id="founder" style="padding:80px 8%; text-align:center; background:#0d0d0d;">
-  <h2 class="section-title">FOUNDER</h2>
-  <div class="card" style="max-width:500px; margin:auto;">
-    <h3 style="font-size:25px;">YOUSIF SARDAR YOUSIF</h3>
-    <p>Founder of YBADI COIN</p>
-    <p style="margin-top:12px;">Building a vision for the future of digital assets.</p>
-  </div>
-</section>
-:::
 
 <footer>
-  <div class="footer-logo">YBADI</div>
 
-  <p>YBADI COIN — The Next Digital Era</p>
+  <div class="brand">YBADI</div>
+
+  <p>GLOBAL DIGITAL NETWORK</p>
+  <p class="arabic">الشبكة الرقمية العالمية</p>
 
   <p>© 2026 YBADI COIN. All Rights Reserved.</p>
 
-  <p>
-    Digital assets involve risk.
-    This website is for informational purposes only.
+  <p>Digital assets involve risk. This website is informational.</p>
+
+  <p class="arabic">
+    الأصول الرقمية تنطوي على مخاطر، وهذا الموقع لأغراض المعلومات فقط.
   </p>
+
 </footer>
 
 </body>
