@@ -339,7 +339,195 @@ footer p {
 </header>
 
 <main>
+<section id="market" class="market-section">
 
+<style>
+.market-section {
+  background: #080808;
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.market-section .market-title {
+  color: #d6ad55;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.market-section .market-ar {
+  color: #f5dc9a;
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  margin-bottom: 35px;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+  gap: 22px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.market-box {
+  background: linear-gradient(145deg,#191919,#090909);
+  border: 1px solid #b38b3e;
+  border-radius: 12px;
+  padding: 30px 18px;
+  box-shadow: 0 0 20px rgba(214,173,85,.08);
+}
+
+.market-box h3 {
+  color: #d6ad55;
+  font-size: 17px;
+}
+
+.market-box .value {
+  color: #fff;
+  font-size: 29px;
+  font-weight: bold;
+  margin: 15px 0;
+  overflow-wrap: anywhere;
+}
+
+.market-box .translation {
+  color: #f5dc9a;
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+.market-note {
+  max-width: 850px;
+  margin: 35px auto 0;
+  color: #aaa;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.market-note .arabic {
+  color: #d6ad55;
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+.legal-box {
+  max-width: 850px;
+  margin: 45px auto 0;
+  padding: 30px;
+  background: #111;
+  border: 1px solid rgba(214,173,85,.35);
+  border-radius: 10px;
+}
+
+.legal-box h3 {
+  color: #d6ad55;
+  margin-bottom: 12px;
+}
+
+.legal-box p {
+  color: #ccc;
+  line-height: 2;
+}
+
+.legal-box .arabic {
+  color: #f5dc9a;
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  margin-top: 12px;
+}
+
+.website-status {
+  margin-top: 25px;
+  color: #d6ad55;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+@media(max-width:600px) {
+  .market-section .market-title {
+    font-size: 27px;
+  }
+  .market-box .value {
+    font-size: 25px;
+  }
+}
+</style>
+
+<div class="market-title">PRICE & MARKET VALUATION</div>
+<div class="market-ar">السعر والقيمة السوقية للمشروع</div>
+
+<div class="market-grid">
+
+  <div class="market-box">
+    <h3>PROPOSED INITIAL PRICE</h3>
+    <div class="value">$0.001</div>
+    <div class="translation">سعر الإطلاق الأولي المقترح</div>
+    <p style="color:#aaa;margin-top:8px;">0.1 CENT PER COIN</p>
+    <p class="translation">0.1 سنت للعملة الواحدة</p>
+  </div>
+
+  <div class="market-box">
+    <h3>TOTAL PLANNED SUPPLY</h3>
+    <div class="value">500,000,000</div>
+    <div class="translation">إجمالي المعروض المخطط</div>
+    <p style="color:#aaa;margin-top:8px;">500 MILLION YBADI</p>
+    <p class="translation">500 مليون عملة يبادي</p>
+  </div>
+
+  <div class="market-box">
+    <h3>PROJECT VALUATION</h3>
+    <div class="value">$500,000</div>
+    <div class="translation">التقييم المستهدف للمشروع</div>
+    <p style="color:#aaa;margin-top:8px;">500 THOUSAND USD</p>
+    <p class="translation">خمسمائة ألف دولار أمريكي</p>
+  </div>
+
+</div>
+
+<div class="market-note">
+  The estimated fully diluted valuation is calculated using
+  the proposed initial price and total planned token supply.
+  It is not a guaranteed market price or actual market capitalization.
+
+  <p class="arabic">
+    تم احتساب التقييم المخفف بالكامل وفقاً لسعر الإطلاق المقترح
+    وإجمالي معروض العملة المخطط. ولا يمثل ذلك سعراً مضموناً
+    أو قيمة سوقية فعلية قبل بدء التداول.
+  </p>
+</div>
+
+<div class="legal-box">
+
+  <h3>LEGAL & REGULATORY STATUS</h3>
+  <div class="market-ar">الوضع القانوني والتنظيمي</div>
+
+  <p>
+    YBADI COIN is currently under development.
+    The project aims to complete applicable legal requirements
+    and obtain necessary licenses and approvals before launch.
+    Any U.S. registrations or licenses will be announced
+    after official verification.
+  </p>
+
+  <p class="arabic">
+    مشروع YBADI COIN قيد التطوير حالياً.
+    يهدف المشروع إلى استكمال المتطلبات القانونية والحصول على
+    التراخيص والموافقات اللازمة قبل الإطلاق.
+    وسيتم الإعلان عن أي تسجيلات أو تراخيص أمريكية
+    بعد الحصول عليها والتحقق منها رسمياً.
+  </p>
+
+  <div class="website-status">
+    WEBSITE UNDER DEVELOPMENT
+  </div>
+
+  <div class="market-ar">
+    الموقع الرسمي قيد التحديث حتى اكتمال المشروع.
+  </div>
+
+</div>
+
+</section>
 <section class="hero" id="home">
 
   <svg class="globe-logo" viewBox="0 0 100 100" fill="none">
